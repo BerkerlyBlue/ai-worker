@@ -1,0 +1,15 @@
+name: translate
+type: prompt
+description: "将文本翻译为指定语言"
+parameters:
+  text:
+    type: string
+    description: "要翻译的文本"
+  target_lang:
+    type: string
+    description: "目标语言"
+    default: "中文"
+prompt: |
+  请将以下文本翻译为{target_lang}：
+
+  {text}

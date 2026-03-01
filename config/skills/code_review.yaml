@@ -1,0 +1,16 @@
+name: code_review
+type: prompt
+description: "对代码进行审查，指出问题和改进建议"
+parameters:
+  code:
+    type: string
+    description: "要审查的代码"
+  language:
+    type: string
+    description: "编程语言"
+prompt: |
+  请审查以下{language}代码，指出潜在问题并给出改进建议：
+
+  ```{language}
+  {code}
+  ```

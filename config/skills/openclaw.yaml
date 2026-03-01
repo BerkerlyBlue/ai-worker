@@ -1,0 +1,8 @@
+name: openclaw
+type: code
+description: "通过本地 OpenClaw 服务执行操作：消息发送、文件读写、命令执行"
+module: "skills.builtin.openclaw"
+class: "OpenClawSkill"
+config:
+  base_url: "${OPENCLAW_BASE_URL:http://localhost:8080}"
+  api_key: "${OPENCLAW_API_KEY:}"

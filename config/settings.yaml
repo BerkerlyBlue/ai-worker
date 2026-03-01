@@ -1,0 +1,7 @@
+llm:
+  base_url: "${LLM_BASE_URL:http://localhost:11434/v1}"
+  api_key: "${LLM_API_KEY:}"
+  model: "${LLM_MODEL:gpt-4o}"
+
+agent:
+  max_steps: 15

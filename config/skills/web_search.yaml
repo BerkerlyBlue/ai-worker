@@ -1,0 +1,7 @@
+name: web_search
+type: code
+description: "搜索互联网获取最新信息"
+module: "skills.builtin.web_search"
+class: "WebSearchSkill"
+config:
+  timeout: 10
